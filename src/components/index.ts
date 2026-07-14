@@ -1,1 +1,1 @@
-export * from './Posts/Posts'
+export { Posts } from './Posts/Posts'
